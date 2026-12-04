@@ -12,7 +12,7 @@ A one-line newspaper headline from crypto's last day, written by a deterministic
 node main.ts
 ```
 
-This writes the headline to `/output/entry.txt` (one line, 92 characters, no trailing newline). Running it twice produces byte-identical output.
+This writes the headline to `/output/entry.txt` (one line, 92 characters, no trailing newline). Running it twice produces byte-identical output. The program is two steps: it holds the headline as one constant, then creates the output directory and writes the file.
 
 ---
 
